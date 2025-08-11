@@ -1,0 +1,26 @@
+{
+	"image": "mcr.microsoft.com/devcontainers/universal:2",
+	"features": {
+		"ghcr.io/devcontainers/features/powershell:1": {},
+		"ghcr.io/devcontainers/features/dotnet": {
+			"version": "latest",
+			"additionalVersions": [
+				"8"
+			]
+		}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-dotnettools.csharp",
+				"ms-dotnettools.vscode-dotnet-runtime",
+				"ms-vscode.powershell",
+				"editorconfig.editorconfig",
+				"ms-vscode.mono-debug",
+				"ms-dotnettools.vscodeintellicode-csharp",
+				"EditorConfig.EditorConfig",
+				"VisualStudioExptTeam.vscodeintellicode"
+			]
+		}
+	}
+}
